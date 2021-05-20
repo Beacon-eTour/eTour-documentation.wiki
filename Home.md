@@ -1,8 +1,6 @@
-Welcome to the eTour-documentation wiki!
+# eTour
 
 This Wiki and it's pages contain documenation of eTour project. Learn about architecture and component solutions through this Wiki.
-
-# eTour
 
 ## Creators of eTour
 
